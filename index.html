@@ -1097,7 +1097,7 @@
             <a href="#projects" class="btn btn-primary">
               <i class="ph-bold ph-squares-four"></i> Explore Projects
             </a>
-            <a href="Santosh_Kumar_Sahoo_Resume.pdf" download="Santosh_Kumar_Sahoo_Resume.pdf" class="btn btn-secondary" onclick="playAudioFx(700, 'triangle', 0.15); showToast('📄 Downloading Resume PDF...', 'ph-download-simple');">
+            <a href="/resume" download="Santosh_Kumar_Sahoo_Resume.pdf" class="btn btn-secondary" onclick="playAudioFx(700, 'triangle', 0.15); showToast('📄 Downloading Resume PDF...', 'ph-download-simple');">
               <i class="ph-bold ph-download-simple"></i> Download Resume PDF
             </a>
             <button class="btn btn-secondary" onclick="openResumeModal()">
@@ -2172,7 +2172,7 @@
       showToast('📄 Downloading Santosh Kumar Sahoo Resume...', 'ph-download-simple');
       
       const link = document.createElement('a');
-      link.href = 'Santosh_Kumar_Sahoo_Resume.pdf';
+      link.href = '/resume';
       link.download = 'Santosh_Kumar_Sahoo_Resume.pdf';
       document.body.appendChild(link);
       link.click();
